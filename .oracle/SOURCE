@@ -1,0 +1,4 @@
+upstream: https://github.com/patrickhener/goshs
+commit: ac1e3a6098278b1e298ef4c96b14ecc2d9c11a9d
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
